@@ -1,0 +1,32 @@
+{
+  "name": "noteme",
+  "version": "0.1.0",
+  "private": true,
+  "description": "NoteMe — multi-tenant restaurant platform: POS + KDS mobile apps, NestJS backend, Next.js admin/billing website.",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build:shared": "npm run build --workspace @noteme/shared",
+    "dev:backend": "npm run start:dev --workspace @noteme/backend",
+    "dev:web": "npm run dev --workspace @noteme/web",
+    "dev:app": "npm run start --workspace @noteme/app",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "db:generate": "npm run db:generate --workspace @noteme/backend",
+    "db:migrate": "npm run db:migrate --workspace @noteme/backend",
+    "db:seed": "npm run db:seed --workspace @noteme/backend"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true,
+    "@prisma/client@5.22.0": true,
+    "prisma@5.22.0": true,
+    "@prisma/engines@5.22.0": true,
+    "@nestjs/core@10.4.22": true,
+    "sharp@0.33.5": true
+  }
+}

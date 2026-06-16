@@ -1,0 +1,45 @@
+# dependencies
+node_modules/
+.pnp.*
+
+# builds
+dist/
+build/
+.next/
+*.tsbuildinfo
+
+# env
+.env
+.env.*
+!.env.example
+
+# databases (local/test)
+*.sqlite
+*.sqlite-journal
+*.db
+prisma/*.db
+prisma/dev.db
+prisma/test.db
+
+# expo
+.expo/
+.expo-shared/
+*.jks
+*.p8
+*.p12
+*.mobileprovision
+*.orig.*
+
+# logs
+*.log
+npm-debug.log*
+
+# os / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# coverage
+coverage/

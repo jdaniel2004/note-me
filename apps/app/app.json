@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "NoteMe",
+    "slug": "noteme",
+    "scheme": "noteme",
+    "version": "0.1.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0f172a"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "pt.noteme.app"
+    },
+    "android": {
+      "package": "pt.noteme.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-notifications"
+    ],
+    "experiments": {
+      "typedRoutes": false
+    },
+    "extra": {
+      "apiUrl": "http://localhost:3001",
+      "router": {},
+      "eas": {
+        "projectId": "5cf672fe-dc10-4ddc-97a8-f280b0143776"
+      }
+    },
+    "owner": "dtexetd"
+  }
+}
